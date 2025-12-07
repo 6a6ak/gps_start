@@ -1,0 +1,13 @@
+{
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-esp8266", "id": "esp1", "top": 50, "left": 100, "attrs": { "variant": "esp-12e" } },
+    { "type": "wokwi-gps", "id": "gps1", "top": 50, "left": 300 }
+  ],
+  "connections": [
+    { "from": "gps1:TX", "to": "esp1:D2", "color": "green" },
+    { "from": "gps1:RX", "to": "esp1:D1", "color": "yellow" },
+    { "from": "gps1:VCC", "to": "esp1:3V3", "color": "red" },
+    { "from": "gps1:GND", "to": "esp1:GND", "color": "black" }
+  ]
+}
