@@ -2,6 +2,10 @@
 
 This project demonstrates how to use an ESP8266 microcontroller to read and display GPS data using the TinyGPS++ library and a serial GPS module.
 
+## Wiring Diagram
+
+![ESP8266 GPS Wiring](ESP8266_GPS.PNG)
+
 ## Features
 - Displays satellite count, HDOP (signal quality), fix status
 - Shows latitude, longitude, altitude, speed
