@@ -44,4 +44,4 @@ Time: 14:23:45
 - If you see "No data" or "Not available", the GPS may not have a fix yet.
 
 ## License
-MIT
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
